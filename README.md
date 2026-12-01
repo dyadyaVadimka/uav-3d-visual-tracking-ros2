@@ -46,3 +46,16 @@ Measured on **NVIDIA GeForce GTX 1650 (4 GB)** / Intel Core i5-10300H (ROS 2 Hum
 
 - **3D Metric Distance Estimation:** Extracts median distance from the central ROI of `/camera/camera/depth/image_raw` to hold a configurable target standoff (`6.0 m`).
 - **Target Lock Continuity:** `5-frame` (`~100 ms`) inertial `COASTING` hold-over eliminates bounding box flickering during snow spray and brief occlusions.
+
+
+
+Demo 1 — Real-Time ROS 2 Detection & Inertial Coasting (~50 FPS on GTX 1650)
+
+
+Demo 2 — Closed-Loop PID Telemetry HUD Overlay
+
+https://github.com/user-attachments/assets/ddb9fef5-24c8-41c5-be9d-131ad3810190
+
+
+
+
