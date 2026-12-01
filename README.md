@@ -27,4 +27,10 @@ Production-grade ROS 2 autonomous aerial tracking system capable of detecting, l
 ## Testing & Verification
 
 - C++ Control & PID Tests: `colcon test --packages-select drone_control --event-handlers console_direct+`
-- Python Perception & 3D Depth Tests: `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 pytest src/drone_perception/test/`
+- Python Perception & 3D Depth Tests: `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 pytest src/drone_perception/test/`
+
+https://github.com/user-attachments/assets/4b026a9b-a95d-41f5-90af-47cecc40b8d1
+
+
+
+
