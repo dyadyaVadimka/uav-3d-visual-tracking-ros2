@@ -42,7 +42,7 @@ Measured on **NVIDIA GeForce GTX 1650 (4 GB)** / Intel Core i5-10300H (ROS 2 Hum
 | Model & Resolution | Primary Use Case | Pure GPU Inference (100-frame avg) | End-to-End ROS 2 Node Rate (`ros2 topic hz`) |
 | :--- | :--- | :---: | :---: |
 | **YOLOv8n** (`320x320`) | Fast onboard tracking | `16.35 ms` (**61.2 FPS**) | **~50 FPS** (video stream) / `4–7 FPS` (Gazebo SITL) |
-| **YOLOv8s** (`640x640`) | Distant aerial targets (ski/snowboard) | `30.73 ms` (**32.5 FPS**) | **~49–50 FPS** (real aerial video replay) |
+| **YOLOv8s** (`640x640`) | Distant aerial targets (ski/snowboard) | `30.73 ms` (**32.5 FPS**) | **~30 FPS** (real aerial video replay) |
 
 - **3D Metric Distance Estimation:** Extracts median distance from the central ROI of `/camera/camera/depth/image_raw` to hold a configurable target standoff (`6.0 m`).
-- **Target Lock Continuity:** `5-frame` (`~100 ms`) inertial `COASTING` hold-over eliminates bounding box flickering during snow spray and brief occlusions.
+- **Target Lock Continuity:** `5-frame` (`~100 ms`) inertial `COASTING` hold-over eliminates bounding box flickering during snow spray and brief occlusions.
