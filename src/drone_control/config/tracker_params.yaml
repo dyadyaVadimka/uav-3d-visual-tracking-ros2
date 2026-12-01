@@ -1,0 +1,27 @@
+detector_node:
+  ros__parameters:
+    camera_topic: "/camera/camera/image_raw"
+    depth_topic: "/camera/camera/depth/image_raw"
+    model_name: "yolov8n.pt"
+    imgsz: 320
+    use_onnx: false
+    tracker_type: "bytetrack.yaml"
+    target_classes: ["person", "car"]
+    conf_threshold: 0.25
+    lock_timeout_sec: 5.0
+    publish_debug_image: true
+
+tracker_controller:
+  ros__parameters:
+    takeoff_altitude: 3.5
+    target_distance_m: 6.0
+    kp_yaw: 0.28
+    ki_yaw: 0.0
+    kd_yaw: 0.04
+    kp_dist: 0.40
+    ki_dist: 0.05
+    kd_dist: 0.05
+    filter_alpha: 0.60
+    search_yaw_rate: 0.20
+    max_forward_speed: 1.5
+    target_lost_timeout_sec: 4.0

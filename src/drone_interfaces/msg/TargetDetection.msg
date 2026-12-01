@@ -1,0 +1,10 @@
+std_msgs/Header header
+bool detected
+int32 track_id
+string class_name
+float32 confidence
+float32 error_x
+float32 error_y
+float32 area_ratio
+bool has_depth
+float32 distance_m

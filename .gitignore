@@ -1,0 +1,14 @@
+build/
+install/
+log/
+src/px4_msgs/
+models/
+*.pt
+*.onnx
+*.engine
+*.mp4
+__pycache__/
+*.py[cod]
+*.so
+*.o
+.pytest_cache/
