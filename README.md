@@ -29,8 +29,6 @@ Production-grade ROS 2 autonomous aerial tracking system capable of detecting, l
 - C++ Control & PID Tests: `colcon test --packages-select drone_control --event-handlers console_direct+`
 - Python Perception & 3D Depth Tests: `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 pytest src/drone_perception/test/`
 
-https://github.com/user-attachments/assets/4b026a9b-a95d-41f5-90af-47cecc40b8d1
-
 
 
 
@@ -49,13 +47,11 @@ Measured on **NVIDIA GeForce GTX 1650 (4 GB)** / Intel Core i5-10300H (ROS 2 Hum
 
 
 
-Demo 1 — Real-Time ROS 2 Detection & Inertial Coasting (~50 FPS on GTX 1650)
 
 
-Demo 2 — Closed-Loop PID Telemetry HUD Overlay
 
 https://github.com/user-attachments/assets/ddb9fef5-24c8-41c5-be9d-131ad3810190
-
+Demo 1 — Real-Time ROS 2 Detection & Inertial Coasting (~50 FPS on GTX 1650)
 
 
 
